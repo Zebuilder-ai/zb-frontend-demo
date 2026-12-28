@@ -1,0 +1,1 @@
+function e(e,t){return new Date(e).toLocaleDateString(t,{timeZone:`UTC`})}export{e as t};
