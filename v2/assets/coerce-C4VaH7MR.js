@@ -1,1 +1,0 @@
-import{r as e,x as t}from"./schemas-B4czJp2E.js";function n(n){return t(e,n)}export{n as t};
