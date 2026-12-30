@@ -1,2 +1,2 @@
-import{C as e}from"./iso-00AsVMTP.js";import{I as t,J as n,d as r,r as i}from"./dist-DwOcix6I.js";import{t as a}from"./auth-C-UetKJa.js";var o=e();function s(){let{t:e}=n(),s=a.map(e=>`${e.email} : ${e.password}`).join(`
+import{C as e}from"./iso-00AsVMTP.js";import{I as t,J as n,d as r,r as i}from"./dist-DjLoRo98.js";import{t as a}from"./auth-C-UetKJa.js";var o=e();function s(){let{t:e}=n(),s=a.map(e=>`${e.email} : ${e.password}`).join(`
 `);return(0,o.jsxs)(t,{gap:5,children:[(0,o.jsx)(i,{tone:`info`,title:e(`auth.login.mockAccounts.title`),children:e(`auth.login.mockAccounts.description`)}),(0,o.jsx)(r,{filename:e(`auth.login.mockAccounts.filename`),language:`text`,code:s})]})}export{s as MockAccountsHint};
