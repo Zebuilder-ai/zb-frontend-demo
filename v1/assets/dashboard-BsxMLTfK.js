@@ -1,0 +1,1 @@
+import{_ as e,f as t,g as n,o as r,t as i,u as a}from"./iso-gjvWjEuu.js";var o=a().nonnegative(),s=n({comment:e(),occurredAt:i()}),c=n({rate:t().min(0).max(1).nullable(),totalRatings:o}),l=n({conversationsCount:o,messagesCount:o,budget:n({planConversations:o,usedConversations:o}),trend:r(o).length(7),satisfaction:c,verbatims:r(s)});export{l as t};

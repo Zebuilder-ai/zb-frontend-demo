@@ -1,1 +1,0 @@
-import{f as e,g as t,h as n,o as r,t as i,u as a}from"./iso-00AsVMTP.js";var o=a().nonnegative(),s=n({comment:t(),occurredAt:i()}),c=n({rate:e().min(0).max(1).nullable(),totalRatings:o}),l=n({conversationsCount:o,messagesCount:o,budget:n({planConversations:o,usedConversations:o}),trend:r(o).length(7),satisfaction:c,verbatims:r(s)});export{l as t};
