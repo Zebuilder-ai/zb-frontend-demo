@@ -1,0 +1,1 @@
+var e=3600;function t(e){return Math.max(1,Math.ceil(e/60))}function n(t){return Math.ceil(t/e)}export{n,t as r,e as t};
